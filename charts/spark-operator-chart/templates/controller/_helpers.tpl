@@ -145,6 +145,18 @@ Create the role policy rules for the controller in every Spark job namespace
 - apiGroups:
   - ""
   resources:
+  - persistentvolumeclaims
+  verbs:
+  - get
+  - list
+  - watch
+  - create
+  - update
+  - delete
+  - patch
+- apiGroups:
+  - ""
+  resources:
   - events
   verbs:
   - create
